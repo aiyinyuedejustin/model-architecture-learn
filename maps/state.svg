@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1190" height="436" viewBox="0 0 1190 436" role="img" aria-labelledby="t d">
+<title id="t">同一把键，比较三种状态更新</title><desc id="d">状态矩阵初始两列为 (2,0) 和 (0,6)。键为第一基向量，新值为 (0,4)。普通加法、完全纠错、带门部分纠错给出不同的两列。</desc>
+<rect width="100%" height="100%" fill="#f8fafb"/>
+<g font-family="Inter, -apple-system, Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" fill="#112e3c">
+<text x="34" y="49" font-size="27" font-weight="700" text-anchor="start" fill="#122c3d">03  /  写入同一条关联，谁还记得旧值？</text>
+<text x="34" y="89" font-size="19" font-weight="400" text-anchor="start" fill="#465c71">键 k = (1, 0)ᵀ 只选第一列。希望以后用它读出新值 v = (0, 4)ᵀ。三种写法都从最左边的旧状态开始。</text>
+<rect x="26" y="116" width="262" height="294" rx="13" fill="#ffffff"/>
+<text x="157" y="157" font-size="21" font-weight="700" text-anchor="middle" fill="#122c3d">写入前</text>
+<rect x="75" y="181" width="79" height="61" rx="6" fill="#284c85"/>
+<text x="114.5" y="221" font-size="26" font-weight="700" text-anchor="middle" fill="white">2</text>
+<rect x="159" y="181" width="79" height="61" rx="6" fill="#e5ebf2"/>
+<text x="198.5" y="221" font-size="26" font-weight="700" text-anchor="middle" fill="#1a3946">0</text>
+<rect x="75" y="247" width="79" height="61" rx="6" fill="#284c85"/>
+<text x="114.5" y="287" font-size="26" font-weight="700" text-anchor="middle" fill="white">0</text>
+<rect x="159" y="247" width="79" height="61" rx="6" fill="#e5ebf2"/>
+<text x="198.5" y="287" font-size="26" font-weight="700" text-anchor="middle" fill="#1a3946">6</text>
+<text x="157" y="351" font-size="20" font-weight="700" text-anchor="middle" fill="#122c3d">旧值 (2, 0)</text>
+<text x="157" y="386" font-size="17" font-weight="400" text-anchor="middle" fill="#465c71">第二列 (0, 6)</text>
+<rect x="317" y="116" width="262" height="294" rx="13" fill="#ffffff"/>
+<text x="448" y="157" font-size="21" font-weight="700" text-anchor="middle" fill="#122c3d">加法式线性注意力</text>
+<rect x="366" y="181" width="79" height="61" rx="6" fill="#077770"/>
+<text x="405.5" y="221" font-size="26" font-weight="700" text-anchor="middle" fill="white">2</text>
+<rect x="450" y="181" width="79" height="61" rx="6" fill="#e5ebf2"/>
+<text x="489.5" y="221" font-size="26" font-weight="700" text-anchor="middle" fill="#1a3946">0</text>
+<rect x="366" y="247" width="79" height="61" rx="6" fill="#077770"/>
+<text x="405.5" y="287" font-size="26" font-weight="700" text-anchor="middle" fill="white">4</text>
+<rect x="450" y="247" width="79" height="61" rx="6" fill="#e5ebf2"/>
+<text x="489.5" y="287" font-size="26" font-weight="700" text-anchor="middle" fill="#1a3946">6</text>
+<text x="448" y="351" font-size="20" font-weight="700" text-anchor="middle" fill="#122c3d">读出 (2, 4)</text>
+<text x="448" y="386" font-size="17" font-weight="400" text-anchor="middle" fill="#465c71">旧值与新值相加</text>
+<rect x="608" y="116" width="262" height="294" rx="13" fill="#ffffff"/>
+<text x="739" y="157" font-size="21" font-weight="700" text-anchor="middle" fill="#122c3d">DeltaNet</text>
+<rect x="657" y="181" width="79" height="61" rx="6" fill="#077770"/>
+<text x="696.5" y="221" font-size="26" font-weight="700" text-anchor="middle" fill="white">0</text>
+<rect x="741" y="181" width="79" height="61" rx="6" fill="#e5ebf2"/>
+<text x="780.5" y="221" font-size="26" font-weight="700" text-anchor="middle" fill="#1a3946">0</text>
+<rect x="657" y="247" width="79" height="61" rx="6" fill="#077770"/>
+<text x="696.5" y="287" font-size="26" font-weight="700" text-anchor="middle" fill="white">4</text>
+<rect x="741" y="247" width="79" height="61" rx="6" fill="#e5ebf2"/>
+<text x="780.5" y="287" font-size="26" font-weight="700" text-anchor="middle" fill="#1a3946">6</text>
+<text x="739" y="351" font-size="20" font-weight="700" text-anchor="middle" fill="#122c3d">读出 (0, 4)</text>
+<text x="739" y="386" font-size="17" font-weight="400" text-anchor="middle" fill="#465c71">β = 1，完全纠错</text>
+<rect x="899" y="116" width="262" height="294" rx="13" fill="#ffffff"/>
+<text x="1030" y="157" font-size="21" font-weight="700" text-anchor="middle" fill="#122c3d">GDN</text>
+<rect x="948" y="181" width="79" height="61" rx="6" fill="#077770"/>
+<text x="987.5" y="221" font-size="26" font-weight="700" text-anchor="middle" fill="white">0.5</text>
+<rect x="1032" y="181" width="79" height="61" rx="6" fill="#ffeac0"/>
+<text x="1071.5" y="221" font-size="26" font-weight="700" text-anchor="middle" fill="#1a3946">0</text>
+<rect x="948" y="247" width="79" height="61" rx="6" fill="#077770"/>
+<text x="987.5" y="287" font-size="26" font-weight="700" text-anchor="middle" fill="white">2</text>
+<rect x="1032" y="247" width="79" height="61" rx="6" fill="#ffeac0"/>
+<text x="1071.5" y="287" font-size="26" font-weight="700" text-anchor="middle" fill="#1a3946">3</text>
+<text x="1030" y="351" font-size="20" font-weight="700" text-anchor="middle" fill="#122c3d">读出 (0.5, 2)</text>
+<text x="1030" y="386" font-size="17" font-weight="400" text-anchor="middle" fill="#465c71">α = β = 0.5，先衰减再纠错</text>
+</g></svg>
